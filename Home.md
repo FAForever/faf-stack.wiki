@@ -10,5 +10,5 @@ Docker for Windows is very limited an will cause problems sooner or later. This 
 
 ## More resources
 
-- Documented [[Hacks]] for our docker containers
+- [[Admin commands]]
 - Additional settings in our [server configuration](Server-configuration)
